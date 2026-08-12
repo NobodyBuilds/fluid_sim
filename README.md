@@ -1,8 +1,8 @@
 # CUDA SPH Fluid Simulation
 
-A real-time Smoothed Particle Hydrodynamics (SPH) fluid simulation running entirely on the GPU. Built from mathematical first principles using CUDA and OpenGL interop — no game engines, no pre-built solvers.
+A real-time Smoothed Particle Hydrodynamics (SPH) fluid simulation running entirely on the GPU.using CUDA and OpenGL interop — no game engines, no pre-built solvers.
 
-Designed for curiosity, and learning GPU-accelerated physics. Scales comfortably from 10k to 200k+ particles at interactive frame rates real-time also capable of running large simulations upto 1 million particles for non real-time renders to use it turn on "simulated" option from ui .
+Designed for curiosity and used ai assistance . Scales comfortably from 10k to 200k+ particles at interactive frame rates real-time also capable of running large simulations upto 1 million particles for non real-time renders to use it turn on "simulated" option from ui .
 
 ---
 ## Demo
@@ -105,4 +105,4 @@ Open-source. Free to use, modify, and learn from.
 
 ## Credits
 
-Built from scratch in CUDA C++ and OpenGL — no game engine, no pre-built physics library.  
+Built with ai assistance in CUDA C++ and OpenGL — no game engine, no pre-built physics library.  
